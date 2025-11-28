@@ -1,0 +1,5 @@
+<launch>
+    <node pkg="rover_status" exec="publisher" />
+    <node pkg="rover_status" exec="publisher2" />
+    <node pkg="rover_status" exec="subscriber" />
+</launch>
